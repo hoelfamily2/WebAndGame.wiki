@@ -12,4 +12,5 @@ Welcome to our First phase of planning our website using the Agile Scrum process
 
 # Burndown Chart
 Our progress by the end of the Sprint Planning phase;)
+
 ![](https://i.postimg.cc/xCw3wHTK/Screen-Shot-2019-01-29-at-11-48-15-AM.png)
