@@ -1,7 +1,7 @@
 Arman - Scrum Master
 
-Emanuel - Product Owner
+Emanuel - Team (coding/wiki)
 
-Eugene - Team (Coder)
+Eugene - Product Owner 
 
-Ben C - Team (????/TBD)
+Ben C - Team (Wiki)
