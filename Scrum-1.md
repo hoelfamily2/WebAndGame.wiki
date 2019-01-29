@@ -6,7 +6,7 @@
 3. As a web developer, I want fewer lines of code, so that the page will load quickly.
 4. As a web developer, I want to make an about page, so that the user can contact the developing team.
 5. As a web developer, I want to make individual pages for each scrum, so that the user can track the progress of the site's creation. 
-
+6. As a web developer, I want to add a pop-up notification welcoming our potential users, so that they feel more comfortable using our website.
 
 
 # Burndown Chart
