@@ -23,6 +23,7 @@
 5) Organize the Code 
 6) Test Code
 7) Organize Roles
+8) Work on game code
 
 
 
