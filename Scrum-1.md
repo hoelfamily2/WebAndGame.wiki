@@ -17,8 +17,8 @@
 
 
 1) Update Cobbold on new developments
-2) Update HoelFamily2
-3) Push new Github 
+2) Update HoelFamily2 Wiki
+3) Push new website code 
 4) Work on user stories
 5) Organize the Code 
 6) Test Code
