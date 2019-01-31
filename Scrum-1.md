@@ -11,7 +11,7 @@
 
 # Burndown Chart
 
-![](https://i.postimg.cc/xCw3wHTK/Screen-Shot-2019-01-29-at-11-48-15-AM.png)
+![](https://i.postimg.cc/Dft5Mrg2/Screen-Shot-2019-01-31-at-2-01-32-PM.png)
 
 # Daily Goals
 
