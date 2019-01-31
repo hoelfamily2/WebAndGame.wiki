@@ -15,4 +15,4 @@
 
 
 # Scrum Meeting Photo
-![Team Photo #1](https://postimg.cc/w3Pbt9gm)
+![Team Photo #1](https://i.postimg.cc/288pK5t2/DSCF9245.jpg)
