@@ -13,6 +13,18 @@
 
 ![](https://i.postimg.cc/xCw3wHTK/Screen-Shot-2019-01-29-at-11-48-15-AM.png)
 
+# Daily Goals
+
+
+1) Update Cobbold on new developments
+2) Update HoelFamily2
+3) Push new Github 
+4) Work on user stories
+5) Organize the Code 
+6) Test Code
+7) Organize Roles
+
+
 
 # Scrum Meeting Photo
 ![Team Photo #1](https://i.postimg.cc/288pK5t2/DSCF9245.jpg)
