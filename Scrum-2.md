@@ -13,19 +13,19 @@
 # Burndown Chart
 
 # Daily Goals
-Personalize the website
+1. Personalize the website
 
-Start working on a presentation 
+2. Start working on a presentation 
 
-Edit wiki for Scrum 2
+3. Edit wiki for Scrum 2
 
-Update the members on the recent developments
+4. Update the members on the recent developments
 
-Work on the code
+5. Work on the code
 
-Have Fun
+7. Have Fun
 
-Work Hard 
+8. Work Hard 
 
 
 # Team Photo
