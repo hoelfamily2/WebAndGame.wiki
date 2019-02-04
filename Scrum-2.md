@@ -11,7 +11,7 @@
 
 
 # Burndown Chart
-![Chart](https://i.postimg.cc/nrP342fN/Screen-Shot-2019-02-04-at-9-04-37-AM.png)
+![Chart](https://i.postimg.cc/GpfxtQGf/Scrum-2.png)
 
 
 # Daily Goals
