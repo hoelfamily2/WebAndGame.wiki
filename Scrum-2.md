@@ -12,7 +12,20 @@
 
 # Burndown Chart
 
+# Daily Goals
+Personalize the website
 
+Start working on a presentation 
+
+Edit wiki for Scrum 2
+
+Update the members on the recent developments
+
+Work on the code
+
+Have Fun
+
+Work Hard 
 
 
 # Team Photo
