@@ -32,3 +32,6 @@
 
 # Team Photo
 ![The team](https://i.postimg.cc/J0Yp3Lk1/met.jpg)
+
+#  Scrum #2 Reflection
+Period 1 on a cold Monday morning seems like quite the challenge, however not for Hoel Family 2. Coming off the long weekend the team was energized and ready to work again. After a thoughtful scrum meeting led by our scrum master Arman, our team was ready to focus our energy into creating our presentation, filling in text for the website and enhancing our code. Call it a successful period :)
