@@ -29,3 +29,7 @@
 
 # Scrum Meeting Photo
 ![Team Photo #1](https://i.postimg.cc/288pK5t2/DSCF9245.jpg)
+
+# Scrum #1 Reflection
+
+After an insightful scrum meeting and a 
