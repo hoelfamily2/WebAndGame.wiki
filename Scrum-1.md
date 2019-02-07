@@ -32,4 +32,4 @@
 
 # Scrum #1 Reflection
 
-After an insightful scrum meeting and a hard day of work our team completed all our daily goals and managed to knock off two user stories. Despite being a period 4 on Thursday before a long weekend, our team managed to stay on task and work efficiently and accomplished our goals 
+After an insightful scrum meeting and a hard day of work our team completed all our daily goals and managed to knock off two user stories. Despite being a period 4 on Thursday before a long weekend, our team managed to stay on task and work efficiently and accomplished our goals.
