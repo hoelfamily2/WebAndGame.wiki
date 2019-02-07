@@ -12,11 +12,19 @@
 ## Daily Goals
 
 1. Be sure that there aren’t too many lines of code to ensure quick loading times
+
 2. Continue work on presentation
+
 3. Finish up the wiki
+
 4. Finalize all coding (game/website)
-5. Push final code to github
+
+5. Push final code to GitHub
 
 
 ## Burndown Chart
 ![](https://i.postimg.cc/Qxd6y5CZ/Screen-Shot-2019-02-06-at-8-43-47-PM.png)
+
+## Scrum #3 Reflection
+
+Our third and final scrum came quickly with excitement to show off our website and game despite our excitement, the team still had plenty of work ahead of them and managed to perform tremendously under pressure by knocking off one final user story. However, the team decided that it would be best if we left our sixth user story incomplete to better our design. Scrums came to a screeching halt with a great final scrum. 
