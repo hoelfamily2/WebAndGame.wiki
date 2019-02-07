@@ -11,7 +11,12 @@
 
 ## Daily Goals
 
-1. 
+1. Be sure that there aren’t too many lines of code to ensure quick loading times
+2. Continue work on presentation
+3. Finish up the wiki
+4. Finalize all coding (game/website)
+5. Push final code to github
+
 
 ## Burndown Chart
 ![](https://i.postimg.cc/Qxd6y5CZ/Screen-Shot-2019-02-06-at-8-43-47-PM.png)
