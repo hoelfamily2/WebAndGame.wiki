@@ -25,6 +25,11 @@
 ## Burndown Chart
 ![](https://i.postimg.cc/Qxd6y5CZ/Screen-Shot-2019-02-06-at-8-43-47-PM.png)
 
+# Team Photo
+![Photo of a Team](https://i.postimg.cc/CKsG1q0P/ppppp.jpg)
+
+
+
 ## Scrum #3 Reflection
 
 Our third and final scrum came quickly with excitement to show off our website and game despite our excitement, the team still had plenty of work ahead of them and managed to perform tremendously under pressure by knocking off one final user story. However, the team decided that it would be best if we left our sixth user story incomplete to better our design. Scrums came to a screeching halt with a great final scrum. 
